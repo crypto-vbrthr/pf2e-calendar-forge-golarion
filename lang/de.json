@@ -1,0 +1,221 @@
+{
+  "CALENDAR_FORGE_GOLARION": {
+    "Provider": {
+      "Name": "Calendar Forge: Golarion",
+      "Description": "Golarion-Kalenderinhalte für Calendar Forge mit Absalomkalender, Kalendernamen der Inneren See, Somals Mondphasen, Jahreszeiten und wiederkehrenden Feiertagen."
+    },
+    "Calendar": {
+      "Name": "Absalomkalender",
+      "Description": "Der verbreitete Kalender der Inneren See. Er verwendet 24-Stunden-Tage, Siebentagewochen, erdähnliche Monatslängen und alle vier Jahre einen Schalttag im Calistril.",
+      "Era": "AK"
+    },
+    "Formats": {
+      "Date": "{weekday}, {day}. {month} {year} {era}",
+      "DateTime": "{weekday}, {day}. {month} {year} {era}, {hour}:{minute}"
+    },
+    "Months": {
+      "abadius": {
+        "Name": "Abadius",
+        "Short": "Aba"
+      },
+      "calistril": {
+        "Name": "Calistril",
+        "Short": "Cal"
+      },
+      "pharast": {
+        "Name": "Pharast",
+        "Short": "Pha"
+      },
+      "gozran": {
+        "Name": "Gozran",
+        "Short": "Goz"
+      },
+      "desnus": {
+        "Name": "Desnus",
+        "Short": "Des"
+      },
+      "sarenith": {
+        "Name": "Sarenith",
+        "Short": "Sar"
+      },
+      "erastus": {
+        "Name": "Erastus",
+        "Short": "Era"
+      },
+      "arodus": {
+        "Name": "Arodus",
+        "Short": "Aro"
+      },
+      "rova": {
+        "Name": "Rova",
+        "Short": "Rov"
+      },
+      "lamashan": {
+        "Name": "Lamashan",
+        "Short": "Lam"
+      },
+      "neth": {
+        "Name": "Neth",
+        "Short": "Net"
+      },
+      "kuthona": {
+        "Name": "Kuthona",
+        "Short": "Kut"
+      }
+    },
+    "Weekdays": {
+      "moonday": {
+        "Name": "Mondtag",
+        "Short": "Mo"
+      },
+      "toilday": {
+        "Name": "Mühtag",
+        "Short": "Mü"
+      },
+      "wealday": {
+        "Name": "Wohltag",
+        "Short": "Wo"
+      },
+      "oathday": {
+        "Name": "Schwurtag",
+        "Short": "Schw"
+      },
+      "fireday": {
+        "Name": "Feuertag",
+        "Short": "Feu"
+      },
+      "starday": {
+        "Name": "Sterntag",
+        "Short": "St"
+      },
+      "sunday": {
+        "Name": "Sonntag",
+        "Short": "So"
+      }
+    },
+    "Regions": {
+      "InnerSea": "Innere See",
+      "Absalom": "Absalom"
+    },
+    "Seasons": {
+      "Profile": "Gemäßigte Jahreszeiten der Inneren See",
+      "spring": "Frühling",
+      "summer": "Sommer",
+      "autumn": "Herbst",
+      "winter": "Winter"
+    },
+    "Moon": {
+      "Somal": "Somal"
+    },
+    "MoonPhases": {
+      "new": "Neumond",
+      "waxingCrescent": "Zunehmende Sichel",
+      "firstQuarter": "Erstes Viertel",
+      "waxingGibbous": "Zunehmender Mond",
+      "full": "Vollmond",
+      "waningGibbous": "Abnehmender Mond",
+      "lastQuarter": "Letztes Viertel",
+      "waningCrescent": "Abnehmende Sichel"
+    },
+    "Categories": {
+      "general": "Allgemeiner Feiertag",
+      "religious": "Religiöser Feiertag",
+      "absalom": "Absalom"
+    },
+    "Holidays": {
+      "newYear": {
+        "Name": "Neujahr"
+      },
+      "foundationDay": {
+        "Name": "Gründungstag"
+      },
+      "vaultDay": {
+        "Name": "Tag der Schatzkammer"
+      },
+      "merrymead": {
+        "Name": "Merrymead"
+      },
+      "dayOfBones": {
+        "Name": "Tag der Knochen"
+      },
+      "firstbloom": {
+        "Name": "Erstblüte"
+      },
+      "plantingWeek": {
+        "Name": "Pflanzwoche"
+      },
+      "currentseve": {
+        "Name": "Currentseve"
+      },
+      "taxfest": {
+        "Name": "Steuerfest"
+      },
+      "galaOfSails": {
+        "Name": "Gala der Segel"
+      },
+      "norgorberAscendance": {
+        "Name": "Norgorbers Aufstiegstag"
+      },
+      "burningBlades": {
+        "Name": "Brennende Klingen"
+      },
+      "ritualOfStardust": {
+        "Name": "Ritual des Sternenstaubs"
+      },
+      "archerfeast": {
+        "Name": "Bogenschützenfest"
+      },
+      "inheritorAscendance": {
+        "Name": "Aufstieg der Erbin"
+      },
+      "armasse": {
+        "Name": "Armasse"
+      },
+      "dayOfTheInheritor": {
+        "Name": "Tag der Erbin"
+      },
+      "harvestFeast": {
+        "Name": "Erntefest"
+      },
+      "swallowtailFestival": {
+        "Name": "Schwalbenschwanzfest"
+      },
+      "iomedaeAscendance": {
+        "Name": "Iomedaes Aufstiegstag"
+      },
+      "krakenFestival": {
+        "Name": "Krakenfest"
+      },
+      "allbirth": {
+        "Name": "Allgeburt"
+      },
+      "abjurantDay": {
+        "Name": "Bannmagiertag"
+      },
+      "evokingDay": {
+        "Name": "Hervorrufungstag"
+      },
+      "transmutatum": {
+        "Name": "Transmutatum"
+      },
+      "caydenAscendance": {
+        "Name": "Cayden Caileans Aufstiegstag"
+      },
+      "winterbloom": {
+        "Name": "Winterblüte"
+      },
+      "crystalhue": {
+        "Name": "Kristallglanz"
+      },
+      "nightOfThePale": {
+        "Name": "Nacht der Blassen"
+      },
+      "turningDay": {
+        "Name": "Wendtag"
+      },
+      "finalDay": {
+        "Name": "Der Letzte Tag"
+      }
+    }
+  }
+}

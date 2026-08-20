@@ -1,0 +1,53 @@
+{
+  "id": "pf2e-calendar-forge-golarion",
+  "title": "Calendar Forge: Golarion",
+  "description": "Localized Golarion calendar content for Calendar Forge: Absalom Reckoning, optional Earth-equivalent names, Inner Sea weekdays, seasons, Somal moon phases, and recurring holidays.",
+  "version": "0.2.0",
+  "authors": [
+    {
+      "name": "Calendar Forge"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf2e",
+        "type": "system"
+      }
+    ],
+    "requires": [
+      {
+        "id": "pf2e-calendar-forge",
+        "type": "module",
+        "compatibility": {
+          "minimum": "0.6.0"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/provider.js"
+  ],
+  "languages": [
+    {
+      "lang": "de",
+      "name": "Deutsch",
+      "path": "lang/de.json"
+    },
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "socket": false,
+  "license": "LICENSE",
+  "readme": "README.md",
+  "url": "",
+  "manifest": "",
+  "download": ""
+}

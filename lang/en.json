@@ -1,0 +1,221 @@
+{
+  "CALENDAR_FORGE_GOLARION": {
+    "Provider": {
+      "Name": "Calendar Forge: Golarion",
+      "Description": "Golarion calendar content for Calendar Forge with the Absalom Reckoning, Inner Sea calendar names, Somal moon phases, seasons, and recurring holidays."
+    },
+    "Calendar": {
+      "Name": "Absalom Reckoning",
+      "Description": "The common calendar of the Inner Sea region. It uses 24-hour days, seven-day weeks, Earth-like month lengths, and a leap day in Calistril every four years.",
+      "Era": "AR"
+    },
+    "Formats": {
+      "Date": "{weekday}, {month} {day}, {year} {era}",
+      "DateTime": "{weekday}, {month} {day}, {year} {era}, {hour}:{minute}"
+    },
+    "Months": {
+      "abadius": {
+        "Name": "Abadius",
+        "Short": "Aba"
+      },
+      "calistril": {
+        "Name": "Calistril",
+        "Short": "Cal"
+      },
+      "pharast": {
+        "Name": "Pharast",
+        "Short": "Pha"
+      },
+      "gozran": {
+        "Name": "Gozran",
+        "Short": "Goz"
+      },
+      "desnus": {
+        "Name": "Desnus",
+        "Short": "Des"
+      },
+      "sarenith": {
+        "Name": "Sarenith",
+        "Short": "Sar"
+      },
+      "erastus": {
+        "Name": "Erastus",
+        "Short": "Era"
+      },
+      "arodus": {
+        "Name": "Arodus",
+        "Short": "Aro"
+      },
+      "rova": {
+        "Name": "Rova",
+        "Short": "Rov"
+      },
+      "lamashan": {
+        "Name": "Lamashan",
+        "Short": "Lam"
+      },
+      "neth": {
+        "Name": "Neth",
+        "Short": "Net"
+      },
+      "kuthona": {
+        "Name": "Kuthona",
+        "Short": "Kut"
+      }
+    },
+    "Weekdays": {
+      "moonday": {
+        "Name": "Moonday",
+        "Short": "M"
+      },
+      "toilday": {
+        "Name": "Toilday",
+        "Short": "T"
+      },
+      "wealday": {
+        "Name": "Wealday",
+        "Short": "W"
+      },
+      "oathday": {
+        "Name": "Oathday",
+        "Short": "O"
+      },
+      "fireday": {
+        "Name": "Fireday",
+        "Short": "F"
+      },
+      "starday": {
+        "Name": "Starday",
+        "Short": "St"
+      },
+      "sunday": {
+        "Name": "Sunday",
+        "Short": "Su"
+      }
+    },
+    "Regions": {
+      "InnerSea": "Inner Sea",
+      "Absalom": "Absalom"
+    },
+    "Seasons": {
+      "Profile": "Inner Sea temperate seasons",
+      "spring": "Spring",
+      "summer": "Summer",
+      "autumn": "Autumn",
+      "winter": "Winter"
+    },
+    "Moon": {
+      "Somal": "Somal"
+    },
+    "MoonPhases": {
+      "new": "New Moon",
+      "waxingCrescent": "Waxing Crescent",
+      "firstQuarter": "First Quarter",
+      "waxingGibbous": "Waxing Gibbous",
+      "full": "Full Moon",
+      "waningGibbous": "Waning Gibbous",
+      "lastQuarter": "Last Quarter",
+      "waningCrescent": "Waning Crescent"
+    },
+    "Categories": {
+      "general": "General observance",
+      "religious": "Religious observance",
+      "absalom": "Absalom"
+    },
+    "Holidays": {
+      "newYear": {
+        "Name": "New Year"
+      },
+      "foundationDay": {
+        "Name": "Foundation Day"
+      },
+      "vaultDay": {
+        "Name": "Vault Day"
+      },
+      "merrymead": {
+        "Name": "Merrymead"
+      },
+      "dayOfBones": {
+        "Name": "Day of Bones"
+      },
+      "firstbloom": {
+        "Name": "Firstbloom"
+      },
+      "plantingWeek": {
+        "Name": "Planting Week"
+      },
+      "currentseve": {
+        "Name": "Currentseve"
+      },
+      "taxfest": {
+        "Name": "Taxfest"
+      },
+      "galaOfSails": {
+        "Name": "Gala of Sails"
+      },
+      "norgorberAscendance": {
+        "Name": "Norgorber's Ascendance Day"
+      },
+      "burningBlades": {
+        "Name": "Burning Blades"
+      },
+      "ritualOfStardust": {
+        "Name": "Ritual of Stardust"
+      },
+      "archerfeast": {
+        "Name": "Archerfeast"
+      },
+      "inheritorAscendance": {
+        "Name": "The Inheritor's Ascendance"
+      },
+      "armasse": {
+        "Name": "Armasse"
+      },
+      "dayOfTheInheritor": {
+        "Name": "Day of the Inheritor"
+      },
+      "harvestFeast": {
+        "Name": "Harvest Feast"
+      },
+      "swallowtailFestival": {
+        "Name": "Swallowtail Festival"
+      },
+      "iomedaeAscendance": {
+        "Name": "Iomedae's Ascendance Day"
+      },
+      "krakenFestival": {
+        "Name": "Kraken Festival"
+      },
+      "allbirth": {
+        "Name": "Allbirth"
+      },
+      "abjurantDay": {
+        "Name": "Abjurant Day"
+      },
+      "evokingDay": {
+        "Name": "Evoking Day"
+      },
+      "transmutatum": {
+        "Name": "Transmutatum"
+      },
+      "caydenAscendance": {
+        "Name": "Cayden Cailean's Ascendance Day"
+      },
+      "winterbloom": {
+        "Name": "Winterbloom"
+      },
+      "crystalhue": {
+        "Name": "Crystalhue"
+      },
+      "nightOfThePale": {
+        "Name": "Night of the Pale"
+      },
+      "turningDay": {
+        "Name": "Turning Day"
+      },
+      "finalDay": {
+        "Name": "The Final Day"
+      }
+    }
+  }
+}
